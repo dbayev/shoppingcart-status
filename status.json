@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "state": "maintenance",
-  "updatedAt": "2026-11-24T22:30:01Z",
-  "until": "2026-11-24T22:57:00Z",
+  "state": "ok",
+  "updatedAt": "2026-11-24T22:48:27Z",
+  "until": null,
   "minAppVersion": {
     "android": "1.0.0",
     "ios": "0.1.0"
